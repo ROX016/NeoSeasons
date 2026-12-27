@@ -20,8 +20,4 @@ Configuration
 
 Compatibility
 - **Minecraft:** 1.20.x / 1.21.x
-- **Loaders:** Fabric, NeoForge
-- **Known conflicts:** [List any incompatible mods]
 
-License
-[Specify license, e.g., MIT / LGPLv3]
