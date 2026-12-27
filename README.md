@@ -15,9 +15,6 @@ Installation
 2. Place `NeoSeasons.jar` into your `mods` folder
 3. Launch Minecraft with Fabric / NeoForge loader
 
-Configuration
-[Describe config options here if applicable]
-
 Compatibility
 - **Minecraft:** 1.20.x / 1.21.x
 
